@@ -29,5 +29,5 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Personal interview notes (kept locally, not submitted)
+# Personal interview notes 
 docs/interview_prep.md
