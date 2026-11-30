@@ -1,0 +1,12 @@
+# ---------------------------------------------------------------
+# Runtime dependencies (needed to run src/task1 and src/task2)
+# ---------------------------------------------------------------
+requests>=2.31,<3
+# Imported directly for the Retry policy (Retry(retry_after_max=...)), so it is
+# listed explicitly even though requests also installs it.
+urllib3>=2.8,<3
+
+# ---------------------------------------------------------------
+# Development dependencies (needed only to run the test suite)
+# ---------------------------------------------------------------
+pytest>=8.0,<10
