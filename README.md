@@ -61,7 +61,7 @@ assessment/
 
 **Requirements:** Python 3.10 or newer (`python --version`), with `pip`.
 
-All commands are run from the project root (`techkraft-ai-assessment/`).
+All commands are run from the project root (`assessment/`).
 
 ### 1. Create a virtual environment
 
