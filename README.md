@@ -265,13 +265,6 @@ skip urllib3's retry logic entirely.
   server accepts connections but never answers). A new `requests.Session` is
   created per call, so connections are not reused across calls.
 
-## Possible future improvements
-
-- Use `BeautifulSoup` for HTML and NLTK/spaCy for lemmatisation and better
-  tokenisation.
-- Reuse one long-lived `requests.Session` (connection pooling), add jitter to
-  the backoff, and add a circuit breaker so a dead API is not retried on every
-  call.
 - Validate schemas with `pydantic`; add a CLI (`argparse`) for input/output
   paths and limits.
 - Add linting/formatting (`ruff`, `black`), type checking (`mypy`), coverage
