@@ -1,0 +1,114 @@
+[
+  {
+    "ticket_id": "TKT-1001",
+    "customer_id": "C-501",
+    "category": "IT Support",
+    "priority": "high",
+    "created_at": "2024-05-01T09:15:00",
+    "query": "<p>I forgot my VPN password and need to reset it urgently.</p>"
+  },
+  {
+    "ticket_id": "TKT-1002",
+    "customer_id": "C-502",
+    "category": "HR",
+    "priority": "medium",
+    "created_at": "2024-05-01T10:02:00",
+    "query": "How many <b>annual leave</b> days do I have left this year?"
+  },
+  {
+    "ticket_id": "TKT-1001",
+    "customer_id": "C-501",
+    "category": "IT Support",
+    "priority": "high",
+    "created_at": "2024-05-01T09:20:00",
+    "query": "<p>Duplicate submission: VPN password reset needed.</p>"
+  },
+  {
+    "ticket_id": "TKT-1003",
+    "customer_id": "C-503",
+    "category": "Billing",
+    "priority": "low",
+    "created_at": "2024-05-01T11:45:00",
+    "query": null
+  },
+  {
+    "ticket_id": "TKT-1004",
+    "customer_id": "C-504",
+    "category": "Billing",
+    "priority": "medium",
+    "created_at": "2024-05-01T12:10:00",
+    "query": "   "
+  },
+  {
+    "ticket_id": "TKT-1005",
+    "customer_id": "C-505",
+    "category": "Billing",
+    "priority": "high",
+    "created_at": "2024-05-02T08:30:00",
+    "query": "   I was charged twice for my monthly subscription! Please refund the duplicate payment.   "
+  },
+  {
+    "ticket_id": "TKT-1006",
+    "customer_id": "C-506",
+    "category": "IT Support",
+    "priority": "medium",
+    "created_at": "2024-05-02T09:00:00",
+    "query": "<div>My laptop cannot connect to the office <i>VPN</i> after the latest update.</div>"
+  },
+  {
+    "ticket_id": "TKT-1007",
+    "customer_id": "C-507",
+    "category": "HR",
+    "priority": "low",
+    "created_at": "2024-05-02T13:25:00",
+    "query": ""
+  },
+  {
+    "ticket_id": "TKT-1008",
+    "customer_id": "C-508",
+    "category": "HR",
+    "priority": "medium",
+    "created_at": "2024-05-02T14:40:00",
+    "query": "What is the company policy on remote work &amp; flexible hours?"
+  },
+  {
+    "ticket_id": "TKT-1009",
+    "customer_id": "C-509",
+    "category": "IT Support",
+    "priority": "high",
+    "created_at": "2024-05-03T07:55:00",
+    "query": "<br/>Password reset link expired; I still cannot log in to my email account.<br/>"
+  },
+  {
+    "ticket_id": "TKT-1010",
+    "customer_id": "C-510",
+    "category": "Billing",
+    "priority": "medium",
+    "created_at": "2024-05-03T10:15:00",
+    "query": "<p>Where can I download the invoice for my last payment?</p>"
+  },
+  {
+    "ticket_id": "TKT-1011",
+    "customer_id": "C-511",
+    "category": "IT Support",
+    "priority": "low",
+    "created_at": "2024-05-03T11:30:00",
+    "query": "<p>   </p>"
+  },
+  {
+    "ticket_id": "TKT-1012",
+    "customer_id": "C-512",
+    "category": "HR",
+    "priority": "medium",
+    "created_at": "2024-05-03T15:05:00",
+    "query": "Can I carry forward unused annual leave to next year?"
+  },
+  {
+    "ticket_id": "TKT-1006",
+    "customer_id": "C-506",
+    "category": "IT Support",
+    "priority": "medium",
+    "created_at": "2024-05-03T16:00:00",
+    "query": "Following up: VPN still not connecting on my laptop."
+  }
+]
